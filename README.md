@@ -60,7 +60,7 @@
   <a href="[আপনার_Facebook/LinkedIn_লিংক]">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="[আপনার_Facebook/Twitter_লিংক]">
+  <a href="[[আপনার_Facebook/Twitter_লিংক](https://x.com/hossainsamim1)]">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
 </p>
