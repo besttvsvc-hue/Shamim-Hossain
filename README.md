@@ -54,12 +54,6 @@ HTML5 • CSS3 • JavaScript • Python
 
 GitHub • Vercel • Netlify
 
-🚀 Development & Deployment
-
-- "GitHub" (https://github.com/)
-- "Vercel" (https://vercel.com/)
-- "Netlify" (https://www.netlify.com/)
-
 📊 GitHub Statistics
 
 <p align="center">
