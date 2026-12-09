@@ -41,21 +41,7 @@ My goal is to evolve this product into a professional commercial solution for el
 
 ---
 
-🛠️ My AI-Powered Technology Stack
 
-🤖 AI Tools
-
-"ChatGPT" (https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-"Claude" (https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-"GitHub Copilot" (https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-"Cursor" (https://img.shields.io/badge/Cursor_AI-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-💻 Web Technologies
-
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 🚀 Development & Deployment
 
@@ -64,6 +50,27 @@ My goal is to evolve this product into a professional commercial solution for el
 "Netlify" (https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ---
+🛠️ My AI-Powered Technology Stack
+
+🤖 AI Tools
+
+- "ChatGPT" (https://chatgpt.com/)
+- "Claude AI" (https://claude.ai/)
+- "GitHub Copilot" (https://github.com/features/copilot)
+- "Cursor AI" (https://cursor.com/)
+
+💻 Web Technologies
+
+- "HTML5" (https://developer.mozilla.org/en-US/docs/Web/HTML)
+- "CSS3" (https://developer.mozilla.org/en-US/docs/Web/CSS)
+- "JavaScript" (https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- "Python" (https://www.python.org/)
+
+🚀 Development & Deployment
+
+- "GitHub" (https://github.com/)
+- "Vercel" (https://vercel.com/)
+- "Netlify" (https://www.netlify.com/)
 
 📊 GitHub Statistics
 
