@@ -40,31 +40,19 @@ https://github.com/besttvsvc-hue/tv-service-management-core
 My goal is to evolve this product into a professional commercial solution for electronics service businesses.
 
 ---
-
-
-
-🚀 Development & Deployment
-
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"Vercel" (https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-"Netlify" (https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
----
 🛠️ My AI-Powered Technology Stack
 
 🤖 AI Tools
 
-- "ChatGPT" (https://chatgpt.com/)
-- "Claude AI" (https://claude.ai/)
-- "GitHub Copilot" (https://github.com/features/copilot)
-- "Cursor AI" (https://cursor.com/)
+ChatGPT • Claude AI • GitHub Copilot • Cursor AI
 
 💻 Web Technologies
 
-- "HTML5" (https://developer.mozilla.org/en-US/docs/Web/HTML)
-- "CSS3" (https://developer.mozilla.org/en-US/docs/Web/CSS)
-- "JavaScript" (https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-- "Python" (https://www.python.org/)
+HTML5 • CSS3 • JavaScript • Python
+
+🚀 Development & Deployment
+
+GitHub • Vercel • Netlify
 
 🚀 Development & Deployment
 
