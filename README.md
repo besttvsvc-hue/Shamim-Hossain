@@ -54,13 +54,13 @@ HTML5 • CSS3 • JavaScript • Python
 
 GitHub • Vercel • Netlify
 
-📊 GitHub Statistics
+📊 My GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=besttvsvc-hue&show_icons=true&theme=radical&hide_border=true" alt="GitHub Statistics"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=besttvsvc-hue&show_icons=true&theme=radical&hide_border=true" alt="GitHub Statistics" />
 </p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=besttvsvc-hue&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages"/>
-</p>---
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=besttvsvc-hue&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</p>
 
 🌐 Connect With Me
 
